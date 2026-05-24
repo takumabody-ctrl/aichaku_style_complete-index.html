@@ -1,0 +1,2317 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>愛着スタイル 完全診断｜なぜ同じ失敗を繰り返すのか｜PREMIUM ¥500</title>
+<meta name="description" content="36問の心理診断で『不安軸 × 回避軸』を測定。2軸マップ・3ゾーン別スコア・繰り返しパターン5選・パートナー組み合わせ診断・変化ロードマップを提供する¥500プレミアム自己分析ツール。">
+<meta name="theme-color" content="#0a0a0f">
+<meta property="og:title" content="愛着スタイル 完全診断">
+<meta property="og:description" content="「また同じことになった」の答えが、ここにある。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  /* ========== ベース ========== */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: 'Noto Sans JP', sans-serif;
+    background: #0a0a0f;
+    color: #f1f5f9;
+    line-height: 1.7;
+    overflow-x: hidden;
+    min-height: 100vh;
+    background-image:
+      radial-gradient(circle at 15% 8%, rgba(99, 102, 241, 0.12), transparent 50%),
+      radial-gradient(circle at 85% 60%, rgba(244, 114, 182, 0.06), transparent 55%),
+      radial-gradient(circle at 50% 100%, rgba(99, 102, 241, 0.06), transparent 60%);
+    background-attachment: fixed;
+    position: relative;
+  }
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: repeating-linear-gradient(
+      0deg,
+      rgba(255,255,255,0.012) 0px,
+      rgba(255,255,255,0.012) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+    pointer-events: none;
+    z-index: 1;
+  }
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 16px;
+    position: relative;
+    z-index: 2;
+  }
+
+  /* ========== 起動オーバーレイ ========== */
+  .boot-overlay {
+    position: fixed;
+    inset: 0;
+    background: #0a0a0f;
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    animation: bootFadeOut 2.6s ease forwards;
+  }
+  @keyframes bootFadeOut {
+    0%, 55% { opacity: 1; }
+    100% { opacity: 0; visibility: hidden; pointer-events: none; }
+  }
+  .boot-overlay .pre-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(16px, 4.5vw, 26px);
+    color: #818cf8;
+    letter-spacing: 0.25em;
+    text-shadow: 0 0 20px rgba(129, 140, 248, 0.5);
+    font-weight: 900;
+    text-align: center;
+    line-height: 1.5;
+    animation: preIn 1.0s ease;
+  }
+  .boot-overlay .pre-sub {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 10px;
+    color: #94a3b8;
+    letter-spacing: 0.25em;
+    margin-top: 12px;
+    animation: preIn 1.0s ease 0.3s backwards;
+  }
+  .boot-overlay .pre-bar {
+    margin-top: 24px;
+    width: 200px;
+    height: 2px;
+    background: #1e1b4b;
+    border-radius: 1px;
+    overflow: hidden;
+    position: relative;
+  }
+  .boot-overlay .pre-bar::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, transparent, #6366f1, transparent);
+    animation: barSlide 1.8s ease;
+  }
+  @keyframes barSlide {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+  }
+  @keyframes preIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ========== ウェルカム ========== */
+  .welcome-bar {
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.15), rgba(129, 140, 248, 0.06));
+    border: 1px solid rgba(99, 102, 241, 0.45);
+    border-radius: 2px;
+    padding: 12px 16px;
+    margin: 16px 0 24px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12.5px;
+    color: #818cf8;
+    font-weight: 700;
+    position: relative;
+  }
+  .welcome-bar::before {
+    content: 'ATTACHMENT REPORT';
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 8px;
+    background: #6366f1;
+    color: #0a0a0f;
+    padding: 2px 6px;
+    letter-spacing: 0.15em;
+    font-weight: 900;
+  }
+  .welcome-bar .check {
+    width: 22px; height: 22px;
+    background: linear-gradient(135deg, #6366f1, #818cf8);
+    color: #0a0a0f;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 12px;
+    flex-shrink: 0;
+    font-family: 'Orbitron', sans-serif;
+  }
+
+  /* ========== ヘッダー ========== */
+  .header {
+    text-align: center;
+    padding: 20px 0 28px;
+  }
+  .header-badges {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 22px;
+    flex-wrap: wrap;
+  }
+  .premium-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: linear-gradient(135deg, #6366f1, #4f46e5);
+    color: #f1f5f9;
+    padding: 6px 14px;
+    border-radius: 2px;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 900;
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    box-shadow: 0 0 24px rgba(99, 102, 241, 0.5);
+    animation: premiumPulse 2.4s ease-in-out infinite;
+  }
+  @keyframes premiumPulse {
+    0%, 100% { box-shadow: 0 0 24px rgba(99, 102, 241, 0.5); }
+    50% { box-shadow: 0 0 40px rgba(99, 102, 241, 0.8); }
+  }
+  .series-tag {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 9.5px;
+    color: #94a3b8;
+    letter-spacing: 0.3em;
+    padding: 5px 12px;
+    border: 1px solid #1e1b4b;
+    border-radius: 2px;
+    text-transform: uppercase;
+  }
+  h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(22px, 6vw, 32px);
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 6px;
+    letter-spacing: 0.03em;
+  }
+  h1 .h1-line1 {
+    display: block;
+    color: #818cf8;
+    font-size: 0.5em;
+    letter-spacing: 0.2em;
+    margin-bottom: 6px;
+  }
+  h1 .h1-line2 {
+    display: block;
+    background: linear-gradient(135deg, #818cf8 0%, #f472b6 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: 0 0 30px rgba(129, 140, 248, 0.3);
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 0.75em;
+    margin-top: 4px;
+    letter-spacing: 0.04em;
+  }
+  h1 .h1-sub {
+    display: block;
+    color: #f1f5f9;
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 0.55em;
+    letter-spacing: 0.04em;
+    margin-top: 6px;
+    opacity: 0.85;
+  }
+  .catchphrase {
+    font-size: 14px;
+    color: #f472b6;
+    margin: 18px auto 6px;
+    max-width: 520px;
+    line-height: 1.8;
+    font-weight: 700;
+  }
+  .subcopy {
+    font-size: 12px;
+    color: #94a3b8;
+    max-width: 520px;
+    margin: 0 auto 18px;
+    line-height: 1.8;
+  }
+
+  /* このツールでわかること */
+  .feature-list {
+    background: linear-gradient(180deg, rgba(10, 10, 24, 0.95), rgba(6, 6, 16, 0.95));
+    border: 1px solid #1e1b4b;
+    border-radius: 2px;
+    padding: 18px 22px;
+    margin: 20px 0;
+    text-align: left;
+    position: relative;
+  }
+  .feature-list::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 60px; height: 2px;
+    background: linear-gradient(90deg, #6366f1, transparent);
+  }
+  .feature-list-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+    color: #818cf8;
+    letter-spacing: 0.2em;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+  }
+  .feature-list ul { list-style: none; padding: 0; }
+  .feature-list li {
+    font-size: 12.5px;
+    color: #cbd5e1;
+    padding: 4px 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .feature-list li .chk {
+    color: #fbbf24;
+    font-weight: 900;
+    font-size: 13px;
+    flex-shrink: 0;
+    line-height: 1.7;
+  }
+
+  /* ========== 進捗バー（固定） ========== */
+  .progress-fixed {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: linear-gradient(180deg, rgba(10, 10, 15, 0.96) 80%, transparent);
+    padding: 10px 0 8px;
+    backdrop-filter: blur(8px);
+    margin: 0 -16px 16px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .progress-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 10px;
+    color: #94a3b8;
+    letter-spacing: 0.1em;
+    margin-bottom: 6px;
+  }
+  .progress-info .pct {
+    color: #fbbf24;
+    font-weight: 800;
+  }
+  .progress-bar {
+    height: 4px;
+    background: #1e1b4b;
+    border-radius: 0;
+    overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #6366f1, #818cf8, #f472b6);
+    width: 0;
+    transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 0 10px rgba(99, 102, 241, 0.5);
+  }
+
+  /* ========== セクション ========== */
+  .section {
+    background: linear-gradient(180deg, rgba(10, 10, 24, 0.95), rgba(6, 6, 16, 0.95));
+    border: 1px solid #1e1b4b;
+    border-radius: 2px;
+    padding: 24px 22px;
+    margin: 18px 0;
+    backdrop-filter: blur(8px);
+    position: relative;
+  }
+  .section::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 50px; height: 2px;
+    background: linear-gradient(90deg, #6366f1, transparent);
+  }
+  .step-label {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 10px;
+    color: #818cf8;
+    letter-spacing: 0.3em;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .step-label::before {
+    content: '◆';
+    color: #6366f1;
+  }
+  .section-title {
+    font-size: 17px;
+    font-weight: 900;
+    color: #f1f5f9;
+    margin-bottom: 22px;
+    letter-spacing: 0.02em;
+  }
+  .zone-divider {
+    margin: 22px 0 16px;
+    padding: 14px 16px;
+    background: rgba(99, 102, 241, 0.06);
+    border: 1px solid rgba(99, 102, 241, 0.25);
+    border-left: 3px solid #6366f1;
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .zone-divider .zone-name {
+    font-size: 14.5px;
+    font-weight: 800;
+    color: #818cf8;
+    letter-spacing: 0.05em;
+  }
+  .zone-divider .zone-count {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 10.5px;
+    color: #94a3b8;
+    letter-spacing: 0.1em;
+  }
+
+  /* ========== フィールド ========== */
+  .field { margin-bottom: 22px; }
+  .field:last-child { margin-bottom: 0; }
+  .field-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    font-weight: 700;
+    color: #94a3b8;
+    margin-bottom: 10px;
+    letter-spacing: 0.04em;
+  }
+  .field-label .req {
+    font-size: 9px;
+    background: #6366f1;
+    color: #f1f5f9;
+    padding: 2px 6px;
+    border-radius: 2px;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+  }
+  .field-label .opt {
+    font-size: 9px;
+    background: #334155;
+    color: #cbd5e1;
+    padding: 2px 6px;
+    border-radius: 2px;
+    font-weight: 700;
+  }
+  .hint { font-size: 10.5px; color: #64748b; margin-top: 6px; line-height: 1.6; }
+
+  /* ========== スライダー ========== */
+  input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(to right, #6366f1 0%, #818cf8 var(--pct, 50%), #1e1b4b var(--pct, 50%));
+    border-radius: 0;
+    outline: none;
+    margin: 14px 0;
+    touch-action: pan-x;
+    cursor: pointer;
+  }
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px; height: 22px;
+    border-radius: 50%;
+    background: #0a0a0f;
+    border: 2px solid #6366f1;
+    cursor: grab;
+    box-shadow: 0 0 14px rgba(99, 102, 241, 0.6);
+  }
+  input[type="range"]::-webkit-slider-thumb:active { cursor: grabbing; transform: scale(1.15); }
+  input[type="range"]::-moz-range-thumb {
+    width: 22px; height: 22px;
+    border-radius: 50%;
+    background: #0a0a0f;
+    border: 2px solid #6366f1;
+    cursor: grab;
+    box-shadow: 0 0 14px rgba(99, 102, 241, 0.6);
+  }
+  .slider-marks {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    color: #475569;
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 0.06em;
+  }
+
+  /* 大数字表示 */
+  .big-num-display { text-align: center; margin: 8px 0 12px; }
+  .big-num {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 34px;
+    font-weight: 900;
+    color: #818cf8;
+    line-height: 1;
+    text-shadow: 0 0 20px rgba(129, 140, 248, 0.5);
+  }
+  .big-num .unit { font-size: 14px; color: #94a3b8; font-family: 'Noto Sans JP', sans-serif; margin-left: 6px; font-weight: 400; }
+
+  /* ========== ボタングループ ========== */
+  .btn-grid {
+    display: grid;
+    gap: 8px;
+  }
+  .btn-grid.col-2 { grid-template-columns: 1fr 1fr; }
+  .btn-grid.col-3 { grid-template-columns: 1fr 1fr 1fr; }
+  .opt-btn {
+    background: #0a0a18;
+    border: 1px solid #1e1b4b;
+    color: #94a3b8;
+    padding: 14px 10px;
+    border-radius: 2px;
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+    font-family: inherit;
+    text-align: center;
+    line-height: 1.5;
+  }
+  .opt-btn:hover {
+    border-color: rgba(99, 102, 241, 0.5);
+    color: #f1f5f9;
+    transform: translateY(-1px);
+  }
+  .opt-btn.active {
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.3), rgba(244, 114, 182, 0.1));
+    border-color: #6366f1;
+    color: #818cf8;
+    box-shadow: 0 0 18px rgba(99, 102, 241, 0.3);
+  }
+
+  /* チェックボックスグループ */
+  .check-grid { display: grid; gap: 8px; grid-template-columns: 1fr; }
+  .check-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #0a0a18;
+    border: 1px solid #1e1b4b;
+    padding: 12px 14px;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: all 0.18s;
+    font-size: 12.5px;
+    color: #cbd5e1;
+    font-weight: 600;
+  }
+  .check-row:hover { border-color: rgba(99, 102, 241, 0.4); }
+  .check-row input[type="checkbox"] {
+    width: 16px; height: 16px;
+    accent-color: #6366f1;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .check-row.checked {
+    background: rgba(99, 102, 241, 0.06);
+    border-color: rgba(99, 102, 241, 0.5);
+    color: #818cf8;
+  }
+
+  /* ========== 36問の質問カード ========== */
+  .question-card {
+    background: #0a0a18;
+    border: 1px solid #1e1b4b;
+    border-left: 3px solid #1e1b4b;
+    border-radius: 2px;
+    padding: 16px 16px 14px;
+    margin-bottom: 10px;
+    transition: all 0.3s;
+  }
+  .question-card.answered {
+    border-left-color: #6366f1;
+    background: rgba(99, 102, 241, 0.04);
+  }
+  .question-card .q-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .question-card .q-num {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 10.5px;
+    color: #6366f1;
+    letter-spacing: 0.1em;
+    font-weight: 800;
+    background: rgba(99, 102, 241, 0.1);
+    padding: 3px 8px;
+    border-radius: 2px;
+    flex-shrink: 0;
+  }
+  .question-card .q-num.axis-anxiety { color: #f472b6; background: rgba(244, 114, 182, 0.1); }
+  .question-card .q-num.axis-avoidance { color: #818cf8; background: rgba(129, 140, 248, 0.1); }
+  .question-card .q-text {
+    font-size: 13.5px;
+    color: #f1f5f9;
+    line-height: 1.6;
+    font-weight: 500;
+  }
+  .q-rating {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 5px;
+    margin-top: 4px;
+  }
+  .q-rating-btn {
+    background: #0a0a0f;
+    border: 1px solid #1e1b4b;
+    color: #94a3b8;
+    padding: 12px 4px;
+    border-radius: 2px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.18s;
+  }
+  .q-rating-btn:hover {
+    border-color: rgba(99, 102, 241, 0.5);
+    color: #f1f5f9;
+  }
+  .q-rating-btn.selected {
+    background: linear-gradient(135deg, #6366f1, #818cf8);
+    color: #f1f5f9;
+    border-color: #6366f1;
+    box-shadow: 0 0 14px rgba(99, 102, 241, 0.5);
+  }
+  .q-rating-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 9.5px;
+    color: #64748b;
+    margin-top: 6px;
+    padding: 0 2px;
+  }
+
+  /* ========== CTAボタン ========== */
+  .cta-wrap { text-align: center; margin: 32px 0 12px; }
+  .cta-btn {
+    background: linear-gradient(135deg, #6366f1 0%, #818cf8 100%);
+    border: none;
+    color: #f1f5f9;
+    padding: 20px 50px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 0.2em;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: all 0.25s;
+    box-shadow: 0 0 32px rgba(99, 102, 241, 0.4), 0 4px 14px rgba(0, 0, 0, 0.4);
+    text-transform: uppercase;
+  }
+  .cta-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 50px rgba(99, 102, 241, 0.6), 0 8px 24px rgba(0, 0, 0, 0.5);
+  }
+  .cta-btn:disabled {
+    background: #1e1b4b;
+    color: #475569;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+  }
+  .cta-wrap.calculated .cta-btn {
+    background: linear-gradient(135deg, #0a0a18, #1e1b4b);
+    color: #94a3b8;
+  }
+  .cta-wrap.calculated .cta-btn:hover { color: #818cf8; }
+  .cta-required {
+    font-size: 11px;
+    color: #f472b6;
+    margin-top: 10px;
+    font-weight: 600;
+  }
+
+  /* ========== 結果セクション ========== */
+  #resultArea { display: none; }
+  #resultArea.show {
+    display: block;
+    animation: resultReveal 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  @keyframes resultReveal {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .result-block { animation: blockReveal 0.6s ease backwards; }
+  .result-block:nth-child(1) { animation-delay: 0.0s; }
+  .result-block:nth-child(2) { animation-delay: 0.15s; }
+  .result-block:nth-child(3) { animation-delay: 0.30s; }
+  .result-block:nth-child(4) { animation-delay: 0.45s; }
+  .result-block:nth-child(5) { animation-delay: 0.60s; }
+  .result-block:nth-child(6) { animation-delay: 0.75s; }
+  .result-block:nth-child(7) { animation-delay: 0.90s; }
+  @keyframes blockReveal {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ① 2軸マップ */
+  .map-card {
+    background: linear-gradient(180deg, rgba(10, 10, 24, 0.98), rgba(6, 6, 16, 0.98));
+    border: 2px solid #6366f1;
+    border-radius: 2px;
+    padding: 24px 16px;
+    margin: 20px 0;
+    text-align: center;
+    position: relative;
+  }
+  .map-card-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+    color: #818cf8;
+    letter-spacing: 0.25em;
+    margin-bottom: 14px;
+    text-transform: uppercase;
+  }
+  .map-svg {
+    max-width: 360px;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+  }
+  .map-legend {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 14px;
+    font-size: 11px;
+    color: #94a3b8;
+    flex-wrap: wrap;
+  }
+  .map-legend .leg-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .map-legend .leg-dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: #fbbf24;
+    box-shadow: 0 0 10px #fbbf24;
+  }
+  .map-coords {
+    margin-top: 14px;
+    padding: 12px 16px;
+    background: rgba(99, 102, 241, 0.06);
+    border: 1px solid rgba(99, 102, 241, 0.25);
+    border-radius: 2px;
+    display: inline-flex;
+    gap: 18px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    color: #f1f5f9;
+  }
+  .map-coords .coord-label { color: #94a3b8; font-size: 10px; margin-right: 4px; letter-spacing: 0.1em; }
+  .map-coords .coord-val.anx { color: #f472b6; text-shadow: 0 0 10px rgba(244, 114, 182, 0.4); }
+  .map-coords .coord-val.avo { color: #818cf8; text-shadow: 0 0 10px rgba(129, 140, 248, 0.4); }
+
+  /* ② メインタイプ表示 */
+  .type-card {
+    background: linear-gradient(180deg, rgba(10, 10, 24, 0.98), rgba(6, 6, 16, 0.98));
+    border: 2px solid #fbbf24;
+    border-radius: 2px;
+    padding: 28px 22px;
+    margin: 20px 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .type-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at center, rgba(251, 191, 36, 0.10), transparent 70%);
+    pointer-events: none;
+  }
+  .type-header {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+    color: #fbbf24;
+    letter-spacing: 0.25em;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    position: relative;
+  }
+  .type-subheader {
+    font-size: 12px;
+    color: #94a3b8;
+    margin-bottom: 18px;
+    position: relative;
+  }
+  .type-name {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: clamp(28px, 7vw, 40px);
+    font-weight: 900;
+    color: #fbbf24;
+    text-shadow: 0 0 30px rgba(251, 191, 36, 0.6);
+    line-height: 1.2;
+    margin: 8px 0;
+    position: relative;
+    letter-spacing: 0.02em;
+  }
+  .type-name-en {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 13px;
+    color: #94a3b8;
+    letter-spacing: 0.2em;
+    margin-bottom: 14px;
+    position: relative;
+  }
+  .type-score-row {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 18px;
+    flex-wrap: wrap;
+    position: relative;
+  }
+  .type-score-cell {
+    text-align: center;
+  }
+  .type-score-cell .label {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 10px;
+    color: #94a3b8;
+    letter-spacing: 0.15em;
+    margin-bottom: 4px;
+  }
+  .type-score-cell .val {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 32px;
+    font-weight: 900;
+    line-height: 1;
+  }
+  .type-score-cell .val .denom { font-size: 14px; color: #475569; }
+  .type-score-cell.anxiety .val { color: #f472b6; text-shadow: 0 0 20px rgba(244, 114, 182, 0.5); }
+  .type-score-cell.avoidance .val { color: #818cf8; text-shadow: 0 0 20px rgba(129, 140, 248, 0.5); }
+
+  /* ③ 3ゾーン比較 */
+  .zone-comparison {
+    background: linear-gradient(180deg, rgba(10, 10, 24, 0.95), rgba(6, 6, 16, 0.95));
+    border: 1px solid #1e1b4b;
+    border-radius: 2px;
+    padding: 24px 22px;
+    margin: 18px 0;
+  }
+  .premium-tag {
+    display: inline-block;
+    background: linear-gradient(135deg, #6366f1, #4f46e5);
+    color: #f1f5f9;
+    padding: 3px 10px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 9.5px;
+    font-weight: 900;
+    letter-spacing: 0.15em;
+    border-radius: 0;
+    margin-bottom: 10px;
+  }
+  .zc-title {
+    font-size: 15px;
+    font-weight: 900;
+    color: #f1f5f9;
+    margin-bottom: 14px;
+  }
+  .zc-row {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: center;
+  }
+  .zc-row .zc-zone {
+    font-size: 12.5px;
+    color: #cbd5e1;
+    font-weight: 700;
+  }
+  .zc-row .zc-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .zc-bar-wrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+  }
+  .zc-bar-wrap .axis-label {
+    width: 36px;
+    color: #94a3b8;
+    font-weight: 700;
+  }
+  .zc-bar-wrap .axis-label.anx { color: #f472b6; }
+  .zc-bar-wrap .axis-label.avo { color: #818cf8; }
+  .zc-bar {
+    flex: 1;
+    height: 6px;
+    background: #1e1b4b;
+    border-radius: 2px;
+    overflow: hidden;
+  }
+  .zc-fill {
+    height: 100%;
+    width: 0;
+    transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 2px;
+  }
+  .zc-fill.anx { background: linear-gradient(90deg, #f472b6, #ec4899); box-shadow: 0 0 8px rgba(244, 114, 182, 0.4); }
+  .zc-fill.avo { background: linear-gradient(90deg, #818cf8, #6366f1); box-shadow: 0 0 8px rgba(129, 140, 248, 0.4); }
+  .zc-bar-wrap .axis-val {
+    width: 32px;
+    text-align: right;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 800;
+    color: #f1f5f9;
+  }
+  .zc-summary {
+    margin-top: 14px;
+    padding: 12px 14px;
+    background: rgba(251, 191, 36, 0.06);
+    border: 1px solid rgba(251, 191, 36, 0.25);
+    border-left: 3px solid #fbbf24;
+    border-radius: 2px;
+    font-size: 12.5px;
+    color: #fde68a;
+    line-height: 1.7;
+  }
+
+  /* ④ 繰り返しパターン */
+  .pattern-list {
+    list-style: none;
+    counter-reset: pat;
+    padding: 0;
+    margin-top: 14px;
+  }
+  .pattern-list li {
+    background: #0a0a18;
+    border: 1px solid #1e1b4b;
+    border-left: 3px solid #f472b6;
+    border-radius: 2px;
+    padding: 14px 16px 14px 50px;
+    margin-bottom: 8px;
+    position: relative;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #cbd5e1;
+    counter-increment: pat;
+    opacity: 0;
+    animation: patternIn 0.5s ease forwards;
+  }
+  .pattern-list li:nth-child(1) { animation-delay: 0.1s; }
+  .pattern-list li:nth-child(2) { animation-delay: 0.4s; }
+  .pattern-list li:nth-child(3) { animation-delay: 0.7s; }
+  .pattern-list li:nth-child(4) { animation-delay: 1.0s; }
+  .pattern-list li:nth-child(5) { animation-delay: 1.3s; }
+  @keyframes patternIn {
+    from { opacity: 0; transform: translateX(-10px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  .pattern-list li::before {
+    content: counter(pat);
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 26px; height: 26px;
+    background: linear-gradient(135deg, #f472b6, #ec4899);
+    color: #0a0a0f;
+    font-weight: 900;
+    font-size: 13px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Orbitron', sans-serif;
+  }
+  .pattern-conclusion {
+    margin-top: 14px;
+    padding: 14px 16px;
+    background: rgba(244, 114, 182, 0.08);
+    border: 1px solid rgba(244, 114, 182, 0.4);
+    border-radius: 2px;
+    text-align: center;
+    font-size: 13.5px;
+    color: #f9a8d4;
+    font-weight: 700;
+    line-height: 1.7;
+    opacity: 0;
+    animation: patternIn 0.5s ease 1.6s forwards;
+  }
+
+  /* ⑤ 組み合わせ診断 */
+  .combo-card {
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.10), rgba(244, 114, 182, 0.06));
+    border: 1px solid rgba(99, 102, 241, 0.4);
+    border-radius: 2px;
+    padding: 22px 20px;
+    margin: 18px 0;
+  }
+  .combo-header {
+    text-align: center;
+    margin-bottom: 16px;
+  }
+  .combo-pair {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 14px;
+    font-weight: 900;
+    color: #f1f5f9;
+    letter-spacing: 0.05em;
+  }
+  .combo-pair .you { color: #f472b6; }
+  .combo-pair .partner { color: #818cf8; }
+  .combo-pair .x { color: #fbbf24; margin: 0 8px; font-size: 18px; }
+  .combo-label {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 6px 16px;
+    background: rgba(251, 191, 36, 0.15);
+    color: #fbbf24;
+    border: 1px solid rgba(251, 191, 36, 0.4);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    font-weight: 900;
+  }
+  .combo-section {
+    margin-bottom: 14px;
+  }
+  .combo-section:last-child { margin-bottom: 0; }
+  .combo-section-title {
+    font-size: 12px;
+    font-weight: 800;
+    color: #818cf8;
+    margin-bottom: 6px;
+    letter-spacing: 0.05em;
+  }
+  .combo-section-text {
+    font-size: 12.5px;
+    color: #cbd5e1;
+    line-height: 1.7;
+    background: #0a0a18;
+    padding: 12px 14px;
+    border-radius: 2px;
+    border-left: 2px solid #6366f1;
+  }
+  .combo-section.warning .combo-section-title { color: #f472b6; }
+  .combo-section.warning .combo-section-text { border-left-color: #f472b6; }
+  .combo-section.action .combo-section-title { color: #fbbf24; }
+  .combo-section.action .combo-section-text { border-left-color: #fbbf24; }
+
+  /* ⑥ 変化ロードマップ */
+  .roadmap-card {
+    background: linear-gradient(180deg, rgba(10, 10, 24, 0.98), rgba(6, 6, 16, 0.98));
+    border: 1px solid #6366f1;
+    border-radius: 2px;
+    padding: 24px 22px;
+    margin: 18px 0;
+  }
+  .roadmap-intro {
+    font-size: 13px;
+    color: #cbd5e1;
+    line-height: 1.7;
+    margin-bottom: 16px;
+    padding: 12px 14px;
+    background: rgba(34, 197, 94, 0.06);
+    border-left: 3px solid #22c55e;
+    border-radius: 2px;
+  }
+  .roadmap-intro strong { color: #22c55e; }
+  .roadmap-step {
+    margin-bottom: 14px;
+    padding: 14px 16px;
+    background: #0a0a18;
+    border: 1px solid #1e1b4b;
+    border-left: 3px solid #6366f1;
+    border-radius: 2px;
+  }
+  .roadmap-step:last-child { margin-bottom: 0; }
+  .roadmap-step-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+  .roadmap-step-num {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+    background: linear-gradient(135deg, #6366f1, #818cf8);
+    color: #0a0a0f;
+    padding: 4px 8px;
+    border-radius: 2px;
+    font-weight: 900;
+    letter-spacing: 0.1em;
+  }
+  .roadmap-step-period {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 10.5px;
+    color: #fbbf24;
+    letter-spacing: 0.1em;
+    font-weight: 700;
+  }
+  .roadmap-step-action {
+    font-size: 13px;
+    color: #f1f5f9;
+    line-height: 1.7;
+    font-weight: 600;
+  }
+  .roadmap-step-detail {
+    font-size: 11.5px;
+    color: #94a3b8;
+    line-height: 1.7;
+    margin-top: 4px;
+  }
+
+  /* ⑦ 詳細解説 */
+  .detail-card {
+    background: linear-gradient(180deg, rgba(10, 10, 24, 0.98), rgba(6, 6, 16, 0.98));
+    border: 1px solid #1e1b4b;
+    border-radius: 2px;
+    padding: 24px 22px;
+    margin: 18px 0;
+  }
+  .detail-card h3 {
+    font-size: 16px;
+    color: #fbbf24;
+    margin-bottom: 14px;
+    font-weight: 900;
+  }
+  .detail-block {
+    margin-bottom: 16px;
+  }
+  .detail-block:last-child { margin-bottom: 0; }
+  .detail-block-title {
+    font-size: 13px;
+    color: #818cf8;
+    font-weight: 800;
+    margin-bottom: 8px;
+    padding-bottom: 4px;
+    border-bottom: 1px dashed #1e1b4b;
+  }
+  .detail-block-body {
+    font-size: 12.5px;
+    color: #cbd5e1;
+    line-height: 1.9;
+  }
+  .detail-block-body ul { list-style: none; padding: 0; margin-top: 4px; }
+  .detail-block-body li {
+    padding-left: 16px;
+    position: relative;
+    margin-bottom: 4px;
+  }
+  .detail-block-body li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: #f472b6;
+  }
+  .detail-block.encourage {
+    background: rgba(244, 114, 182, 0.06);
+    border: 1px solid rgba(244, 114, 182, 0.3);
+    border-radius: 2px;
+    padding: 14px 16px;
+  }
+  .detail-block.encourage .detail-block-title {
+    color: #f472b6;
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 6px;
+  }
+
+  /* シェア */
+  .share-section {
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.10), rgba(244, 114, 182, 0.06));
+    border: 1px solid rgba(99, 102, 241, 0.3);
+    border-radius: 2px;
+    padding: 22px 20px;
+    margin: 18px 0;
+    text-align: center;
+  }
+  .share-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+    color: #818cf8;
+    letter-spacing: 0.2em;
+    margin-bottom: 8px;
+  }
+  .share-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .share-btn {
+    background: #0a0a18;
+    border: 1px solid #1e1b4b;
+    color: #cbd5e1;
+    padding: 13px 12px;
+    border-radius: 2px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.22s;
+    font-family: inherit;
+  }
+  .share-btn:hover {
+    border-color: rgba(99, 102, 241, 0.5);
+    background: #100c24;
+  }
+
+  /* フッター */
+  footer {
+    text-align: center;
+    padding: 44px 16px 32px;
+    color: #475569;
+    font-size: 11px;
+    line-height: 1.9;
+  }
+  .footer-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 13px;
+    color: #6366f1;
+    letter-spacing: 0.15em;
+    margin-bottom: 8px;
+  }
+  .disclaimer-block {
+    background: rgba(99, 102, 241, 0.06);
+    border: 1px solid rgba(99, 102, 241, 0.25);
+    border-left: 3px solid #6366f1;
+    border-radius: 2px;
+    padding: 14px 16px;
+    text-align: left;
+    margin: 18px 0;
+  }
+  .disclaimer-block .ttl {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 10px;
+    color: #818cf8;
+    letter-spacing: 0.2em;
+    margin-bottom: 8px;
+    font-weight: 800;
+  }
+  .disclaimer-block ul { list-style: none; padding: 0; }
+  .disclaimer-block li {
+    font-size: 11px;
+    color: #cbd5e1;
+    padding: 3px 0;
+    padding-left: 14px;
+    position: relative;
+    line-height: 1.6;
+  }
+  .disclaimer-block li::before {
+    content: '・';
+    position: absolute;
+    left: 0;
+    color: #6366f1;
+  }
+  .sister-section {
+    margin: 28px 0 24px;
+    padding-top: 24px;
+    border-top: 1px solid #1e1b4b;
+  }
+  .sister-label {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 10px;
+    color: #6366f1;
+    letter-spacing: 0.25em;
+    margin-bottom: 12px;
+  }
+  .sister-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #0a0a18;
+    border: 1px solid #1e1b4b;
+    border-radius: 2px;
+    padding: 12px 16px;
+    margin-bottom: 8px;
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: all 0.25s;
+    font-size: 12.5px;
+    font-weight: 500;
+    gap: 8px;
+  }
+  .sister-link:hover {
+    border-color: rgba(99, 102, 241, 0.5);
+    color: #818cf8;
+    transform: translateX(4px);
+  }
+  .sister-link .arrow { color: #6366f1; font-family: 'Orbitron', sans-serif; }
+  .sister-link .price {
+    font-size: 10px;
+    background: rgba(99, 102, 241, 0.15);
+    color: #818cf8;
+    padding: 2px 6px;
+    border-radius: 2px;
+    font-weight: 800;
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 0.05em;
+  }
+  .sister-link .price.free { background: rgba(148, 163, 184, 0.15); color: #94a3b8; }
+  .sister-link .price.soon { background: rgba(251, 191, 36, 0.12); color: #fbbf24; }
+  .note-link {
+    margin-top: 16px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+  }
+  .note-link a {
+    color: #818cf8;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(129, 140, 248, 0.3);
+    padding-bottom: 1px;
+  }
+
+  .toast {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background: linear-gradient(135deg, #6366f1, #818cf8);
+    color: #f1f5f9;
+    padding: 12px 24px;
+    border-radius: 2px;
+    font-weight: 800;
+    font-size: 12px;
+    box-shadow: 0 8px 32px rgba(99, 102, 241, 0.5);
+    opacity: 0;
+    transition: opacity 0.3s, transform 0.3s;
+    pointer-events: none;
+    z-index: 100;
+    letter-spacing: 0.05em;
+    font-family: 'Orbitron', sans-serif;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+
+<!-- 起動オーバーレイ -->
+<div class="boot-overlay" id="bootOverlay">
+  <div class="pre-title">ATTACHMENT<br>ANALYSIS SYSTEM</div>
+  <div class="pre-sub">▸ COMPLETE DIAGNOSIS · INITIALIZING ◂</div>
+  <div class="pre-bar"></div>
+</div>
+
+<div class="container">
+
+  <!-- ウェルカム -->
+  <div class="welcome-bar">
+    <span class="check">✓</span>
+    <span>購入ありがとうございます。<strong style="color:#fff;">完全診断モードを起動します</strong></span>
+  </div>
+
+  <!-- ヘッダー -->
+  <header class="header">
+    <div class="header-badges">
+      <span class="premium-badge">💎 PREMIUM ¥500</span>
+      <span class="series-tag">RELATIONSHIP · 05</span>
+    </div>
+    <h1>
+      <span class="h1-line1">ATTACHMENT STYLE</span>
+      <span class="h1-line2">愛着スタイル 完全診断</span>
+      <span class="h1-sub">なぜ同じ失敗を繰り返すのか</span>
+    </h1>
+    <p class="catchphrase">「また同じことになった」の答えが、ここにある。</p>
+    <p class="subcopy">愛着スタイルは「性格」じゃない。<br>幼少期に形成された「心の防衛プログラム」だ。</p>
+
+    <div class="feature-list">
+      <div class="feature-list-title">▸ このツールでわかること</div>
+      <ul>
+        <li><span class="chk">✓</span>あなたの不安スコア × 回避スコア（2軸マップ）</li>
+        <li><span class="chk">✓</span>恋愛・職場・家族の3ゾーン別スコア</li>
+        <li><span class="chk">✓</span>あなたに起きやすい「繰り返しパターン」5選</li>
+        <li><span class="chk">✓</span>パートナーとの組み合わせ診断</li>
+        <li><span class="chk">✓</span>「獲得された安定型」への変化ロードマップ</li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- 進捗バー -->
+  <div class="progress-fixed">
+    <div class="progress-info">
+      <span><span id="progressLabel">DIAGNOSIS PROGRESS</span></span>
+      <span class="pct"><span id="progressCount">0</span> / 36 質問</span>
+    </div>
+    <div class="progress-bar">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+  </div>
+
+  <!-- PHASE 01: 基本プロフィール -->
+  <section class="section">
+    <div class="step-label">PHASE 01 · プロフィール</div>
+    <div class="section-title">基本情報を入力</div>
+
+    <div class="field">
+      <div class="field-label">
+        <span>現在の状況</span>
+        <span class="req">必須</span>
+      </div>
+      <div class="btn-grid col-2" id="statusGrid">
+        <button class="opt-btn active" data-status="交際中">💑 交際中・婚約中</button>
+        <button class="opt-btn" data-status="既婚">💍 既婚</button>
+        <button class="opt-btn" data-status="独身">💔 独身（恋愛経験あり）</button>
+        <button class="opt-btn" data-status="経験少">🌱 恋愛経験が少ない</button>
+      </div>
+    </div>
+
+    <div class="field">
+      <div class="field-label">
+        <span>年齢</span>
+        <span style="font-family:'Orbitron',sans-serif;font-size:10px;color:#818cf8;letter-spacing:0.1em;"><span id="ageVal">25</span> YEARS</span>
+      </div>
+      <div style="padding: 8px 0;">
+        <input type="range" id="ageSlider" min="15" max="60" step="1" value="25">
+      </div>
+      <div class="slider-marks">
+        <span>15</span><span>25</span><span>40</span><span>60</span>
+      </div>
+    </div>
+
+    <div class="field">
+      <div class="field-label">
+        <span>幼少期の家庭環境</span>
+        <span class="opt">参考値</span>
+      </div>
+      <div class="btn-grid col-2" id="childhoodGrid">
+        <button class="opt-btn" data-child="温かく安定">😊 温かく安定していた</button>
+        <button class="opt-btn active" data-child="普通">😐 普通だった</button>
+        <button class="opt-btn" data-child="不安定">😟 不安定・厳しかった</button>
+        <button class="opt-btn" data-child="放任">💔 関係が薄かった・放任</button>
+        <button class="opt-btn" data-child="話したくない">🤐 話したくない</button>
+      </div>
+      <div class="hint">幼少期の環境はスコアに±5点の範囲で参考反映されます（強制的な判定はしません）</div>
+    </div>
+  </section>
+
+  <!-- PHASE 02: 36問の診断 -->
+  <section class="section">
+    <div class="step-label">PHASE 02 · 36問診断</div>
+    <div class="section-title">あなたに当てはまる度合いを選択</div>
+    <div class="hint" style="margin-bottom: 16px; font-size: 11.5px;">
+      <strong style="color:#f472b6;">不安軸</strong>（ピンク）と <strong style="color:#818cf8;">回避軸</strong>（インディゴ）を測定します。<br>
+      恋愛・職場・家族の3ゾーンで各12問。
+    </div>
+
+    <div id="questionsContainer"></div>
+  </section>
+
+  <!-- PHASE 03: パートナー情報 -->
+  <section class="section">
+    <div class="step-label">PHASE 03 · パートナー情報</div>
+    <div class="section-title">組み合わせ診断（任意）</div>
+
+    <div class="field">
+      <div class="field-label">
+        <span>パートナーの愛着スタイル（あなたの主観でOK）</span>
+        <span class="opt">任意</span>
+      </div>
+      <div class="btn-grid col-2" id="partnerGrid">
+        <button class="opt-btn" data-partner="不安">😰 不安型っぽい<br><small style="font-size:10px;color:#64748b;">連絡多い・依存的</small></button>
+        <button class="opt-btn" data-partner="回避">🧊 回避型っぽい<br><small style="font-size:10px;color:#64748b;">距離を置く・1人を好む</small></button>
+        <button class="opt-btn" data-partner="恐れ回避">😨 恐れ回避型っぽい<br><small style="font-size:10px;color:#64748b;">近づきたいが怖い</small></button>
+        <button class="opt-btn" data-partner="安定">😊 安定型っぽい<br><small style="font-size:10px;color:#64748b;">感情的に安定</small></button>
+        <button class="opt-btn active" data-partner="不明">❓ わからない</button>
+        <button class="opt-btn" data-partner="なし">💔 パートナーがいない</button>
+      </div>
+    </div>
+
+    <div class="field">
+      <div class="field-label">
+        <span>今の関係で困っていること（複数選択可）</span>
+        <span class="opt">任意</span>
+      </div>
+      <div class="check-grid" id="troubleGrid">
+        <label class="check-row"><input type="checkbox" data-trouble="cold">相手が感情を出してくれない（冷たく感じる）</label>
+        <label class="check-row"><input type="checkbox" data-trouble="anxiety">自分が不安になりすぎて疲弊する</label>
+        <label class="check-row"><input type="checkbox" data-trouble="reply">連絡・返信の頻度でもめる</label>
+        <label class="check-row"><input type="checkbox" data-trouble="distance">近くなると怖くなって距離を置いてしまう</label>
+        <label class="check-row"><input type="checkbox" data-trouble="repeat">「また同じパターン」を繰り返している気がする</label>
+        <label class="check-row"><input type="checkbox" data-trouble="fear">別れる・離れることへの恐怖が強い</label>
+        <label class="check-row"><input type="checkbox" data-trouble="emotion">感情的になると収拾がつかなくなる</label>
+        <label class="check-row"><input type="checkbox" data-trouble="distrust">相手の気持ちが信じられない</label>
+      </div>
+    </div>
+  </section>
+
+  <!-- 計算ボタン -->
+  <div class="cta-wrap" id="ctaWrap">
+    <button class="cta-btn" id="calcBtn" disabled>▶ 完全診断を実行する</button>
+    <div class="cta-required" id="ctaRequired">※ 36問すべて回答してください（残り <span id="remainingQ">36</span> 問）</div>
+  </div>
+
+  <!-- 結果エリア -->
+  <div id="resultArea">
+
+    <!-- ① 2軸マップ -->
+    <div class="result-block">
+      <div class="map-card">
+        <div class="map-card-title">▸ ATTACHMENT MAP · 2軸座標</div>
+        <svg class="map-svg" id="mapSvg" viewBox="0 0 380 380" xmlns="http://www.w3.org/2000/svg">
+          <!-- JS生成 -->
+        </svg>
+        <div class="map-coords">
+          <div><span class="coord-label">ANXIETY</span><span class="coord-val anx" id="coordAnx">0</span></div>
+          <div><span class="coord-label">AVOIDANCE</span><span class="coord-val avo" id="coordAvo">0</span></div>
+        </div>
+        <div class="map-legend">
+          <div class="leg-item"><span class="leg-dot"></span>あなたの位置</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ② メインタイプ表示 -->
+    <div class="result-block">
+      <div class="type-card">
+        <div class="type-header">▸ ATTACHMENT ANALYSIS COMPLETE</div>
+        <div class="type-subheader">あなたの愛着スタイル</div>
+        <div class="type-name" id="typeName">———</div>
+        <div class="type-name-en" id="typeNameEn">———</div>
+        <div class="type-score-row">
+          <div class="type-score-cell anxiety">
+            <div class="label">▸ 不安スコア</div>
+            <div class="val"><span id="typeAnxScore">0</span><span class="denom"> / 100</span></div>
+          </div>
+          <div class="type-score-cell avoidance">
+            <div class="label">▸ 回避スコア</div>
+            <div class="val"><span id="typeAvoScore">0</span><span class="denom"> / 100</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ③ 3ゾーン比較 -->
+    <div class="result-block">
+      <div class="zone-comparison">
+        <div class="premium-tag">💎 PREMIUM 分析</div>
+        <div class="zc-title">3ゾーン別スコア比較</div>
+        <div id="zoneCompBody"></div>
+        <div class="zc-summary" id="zoneSummary"></div>
+      </div>
+    </div>
+
+    <!-- ④ 繰り返しパターン -->
+    <div class="result-block">
+      <div class="zone-comparison">
+        <div class="premium-tag">💎 PATTERN ANALYSIS</div>
+        <div class="zc-title">あなたに起きやすい「繰り返しパターン」5選</div>
+        <ol class="pattern-list" id="patternList"></ol>
+        <div class="pattern-conclusion">
+          → 「また同じことになった」の正体が、これです
+        </div>
+      </div>
+    </div>
+
+    <!-- ⑤ 組み合わせ診断 -->
+    <div class="result-block" id="comboBlock" style="display:none;">
+      <div class="combo-card">
+        <div class="premium-tag" style="background: linear-gradient(135deg,#f472b6,#ec4899);">💑 COMBINATION ANALYSIS</div>
+        <div class="combo-header">
+          <div class="combo-pair">
+            <span class="you" id="comboYou">———</span>
+            <span class="x">×</span>
+            <span class="partner" id="comboPartner">———</span>
+          </div>
+          <div class="combo-label" id="comboLabel">———</div>
+        </div>
+        <div class="combo-section warning">
+          <div class="combo-section-title">▸ 起きやすいこと</div>
+          <div class="combo-section-text" id="comboHappens">———</div>
+        </div>
+        <div class="combo-section">
+          <div class="combo-section-title">▸ この組み合わせの強み</div>
+          <div class="combo-section-text" id="comboStrength">———</div>
+        </div>
+        <div class="combo-section action">
+          <div class="combo-section-title">▸ 今週から試すこと</div>
+          <div class="combo-section-text" id="comboAction">———</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ⑥ 変化ロードマップ -->
+    <div class="result-block">
+      <div class="roadmap-card">
+        <div class="premium-tag">💎 CHANGE ROADMAP</div>
+        <div class="zc-title">「獲得された安定型」への変化ロードマップ</div>
+        <div class="roadmap-intro">
+          💡 <strong>愛着スタイルは変えられます。</strong><br>
+          これは診断結果であり、断定ではありません。<br>
+          一貫した小さな行動を積み重ねれば、「獲得された安定型」になることが研究でわかっています。
+        </div>
+        <div id="roadmapBody"></div>
+        <div style="margin-top: 14px; padding: 12px 14px; background: rgba(251,191,36,0.05); border-left: 3px solid #fbbf24; font-size: 11.5px; color: #fde68a; line-height: 1.7;">
+          📅 このツールを <strong>3ヶ月後</strong> にもう一度使うと、スコアの変化が確認できます。
+        </div>
+      </div>
+    </div>
+
+    <!-- ⑦ 詳細解説 -->
+    <div class="result-block">
+      <div class="detail-card" id="detailCard"></div>
+    </div>
+
+    <!-- シェア -->
+    <div class="result-block">
+      <div class="share-section">
+        <div class="share-title">▸ SHARE YOUR RESULT</div>
+        <div style="font-size: 12.5px; color: #cbd5e1; line-height: 1.7;">
+          結果をパートナー・友人にシェアして、<br>「お互いの愛着スタイル」を話し合うきっかけに。
+        </div>
+        <div class="share-row">
+          <button class="share-btn" id="copyBtn">📋 結果をコピー</button>
+          <button class="share-btn" id="tweetBtn">𝕏 でシェア</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- フッター -->
+  <footer>
+    <div class="footer-title">▸ TAKUMA</div>
+    <div style="font-size:11px;color:#64748b;margin-bottom:16px;line-height:1.8;">
+      人生を数値化するメディア
+    </div>
+
+    <div class="disclaimer-block">
+      <div class="ttl">⚠ DISCLAIMER · 注意事項</div>
+      <ul>
+        <li>本ツールは学術的な心理検査ではありません</li>
+        <li>愛着スタイル研究（Bowlby・Ainsworth・Hazan & Shaver）をもとにした自己理解のためのツールです</li>
+        <li>愛着の問題が深刻な場合は、心理士・カウンセラーへの相談をお勧めします</li>
+        <li>愛着スタイルは変えられます。これは診断であり、断定ではありません</li>
+      </ul>
+    </div>
+
+    <div class="sister-section">
+      <div class="sister-label">▸ RELATIONSHIP SERIES</div>
+      <a class="sister-link" href="../partner_uwaki_score/index.html">
+        <span>🔍 パートナーの行動変化 浮気確率スコア</span>
+        <span class="price free">無料</span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="sister-link" href="#" style="cursor: not-allowed; opacity: 0.6;">
+        <span>💚 LINE温度差 診断</span>
+        <span class="price soon">近日</span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="sister-link" href="#" style="cursor: not-allowed; opacity: 0.6;">
+        <span>💔 別れの予兆スコア 診断</span>
+        <span class="price soon">近日</span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="sister-link" href="#" style="cursor: not-allowed; opacity: 0.6;">
+        <span>💑 恋愛依存度 診断</span>
+        <span class="price soon">近日</span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+
+    <div class="note-link">
+      <a href="https://note.com/nissy1007" target="_blank" rel="noopener">▷ note.com/nissy1007</a>
+    </div>
+    <div style="margin-top:14px;font-size:10px;color:#475569;">© Attachment Style Complete Diagnosis · Relationship Series</div>
+  </footer>
+</div>
+
+<div class="toast" id="toast">COPIED</div>
+
+<script>
+'use strict';
+
+/* ========== 質問データ ========== */
+const QUESTIONS = [
+  // 恋愛ゾーン
+  { zone: 'love', axis: 'anxiety',   num: 1,  text: '相手から連絡が来ないと、嫌われたかと不安になる' },
+  { zone: 'love', axis: 'anxiety',   num: 2,  text: '交際中、「本当に好きでいてくれているか」何度も確認したくなる' },
+  { zone: 'love', axis: 'anxiety',   num: 3,  text: '別れを告げられる前に、自分から関係を試すようなことをしてしまう' },
+  { zone: 'love', axis: 'anxiety',   num: 4,  text: '相手が楽しそうにしていても、自分が含まれていないと傷つく' },
+  { zone: 'love', axis: 'anxiety',   num: 5,  text: '交際相手が友人と過ごす時間に、必要以上に嫉妬を感じる' },
+  { zone: 'love', axis: 'anxiety',   num: 6,  text: '「自分といても楽しいか」を相手に何度も確認してしまう' },
+  { zone: 'love', axis: 'avoidance', num: 7,  text: '相手が距離を縮めようとすると、逆に引きたくなる' },
+  { zone: 'love', axis: 'avoidance', num: 8,  text: '「好き」と言われると、なぜか居心地が悪くなる' },
+  { zone: 'love', axis: 'avoidance', num: 9,  text: '長く付き合うと相手に失望されると思い、関係を終わらせたくなる' },
+  { zone: 'love', axis: 'avoidance', num: 10, text: '感情的になっている相手を前にすると、冷静になりすぎてしまう' },
+  { zone: 'love', axis: 'avoidance', num: 11, text: '「この人といると自由がない」と感じることが多い' },
+  { zone: 'love', axis: 'avoidance', num: 12, text: '恋愛よりも1人の時間・仕事・趣味を優先したくなることが多い' },
+  // 職場ゾーン
+  { zone: 'work', axis: 'anxiety',   num: 13, text: '上司や同僚に評価されているか、常に気になる' },
+  { zone: 'work', axis: 'anxiety',   num: 14, text: '自分の意見を言うと嫌われると思い、言えないことがある' },
+  { zone: 'work', axis: 'anxiety',   num: 15, text: '「仕事のできない人」と思われることへの恐怖が強い' },
+  { zone: 'work', axis: 'anxiety',   num: 16, text: 'チームで浮いているのではないかと、しばしば感じる' },
+  { zone: 'work', axis: 'anxiety',   num: 17, text: '誰かに怒られた後、その日ずっと引きずる' },
+  { zone: 'work', axis: 'anxiety',   num: 18, text: '「自分はここにいていいのか」と職場で不安になることがある' },
+  { zone: 'work', axis: 'avoidance', num: 19, text: '職場での雑談・飲み会を面倒に感じることが多い' },
+  { zone: 'work', axis: 'avoidance', num: 20, text: 'チームワークより、1人で完結する仕事の方が向いていると思う' },
+  { zone: 'work', axis: 'avoidance', num: 21, text: '誰かに頼ることに抵抗があり、一人でやりきろうとしすぎる' },
+  { zone: 'work', axis: 'avoidance', num: 22, text: '「仲良くなりすぎること」が職場では危険と感じている' },
+  { zone: 'work', axis: 'avoidance', num: 23, text: '感情を職場に持ち込むのを極端に嫌う' },
+  { zone: 'work', axis: 'avoidance', num: 24, text: '上司・先輩との距離を縮めることが、なんとなく苦手' },
+  // 家族ゾーン
+  { zone: 'family', axis: 'anxiety',   num: 25, text: '親に「迷惑をかけてはいけない」という気持ちが今も強い' },
+  { zone: 'family', axis: 'anxiety',   num: 26, text: '家族に自分の本音を話すと、心配をかけると思い話せない' },
+  { zone: 'family', axis: 'anxiety',   num: 27, text: '親の反応・機嫌を読むのが、子どもの頃から得意だった' },
+  { zone: 'family', axis: 'anxiety',   num: 28, text: '家族からの連絡を見ると、条件反射的に緊張する' },
+  { zone: 'family', axis: 'anxiety',   num: 29, text: '「親を怒らせてはいけない」「失望させてはいけない」が今も続いている' },
+  { zone: 'family', axis: 'anxiety',   num: 30, text: '大人になった今も、親に承認されたいという気持ちがある' },
+  { zone: 'family', axis: 'avoidance', num: 31, text: '家族と感情的な話をするのが得意ではない' },
+  { zone: 'family', axis: 'avoidance', num: 32, text: '「家族だから」という理由での干渉を息苦しく感じる' },
+  { zone: 'family', axis: 'avoidance', num: 33, text: '親に弱みを見せることが、今も難しい' },
+  { zone: 'family', axis: 'avoidance', num: 34, text: '家族より友人・パートナーに相談することが多い' },
+  { zone: 'family', axis: 'avoidance', num: 35, text: '帰省すると疲れる・距離を置きたくなる' },
+  { zone: 'family', axis: 'avoidance', num: 36, text: '家族に感謝や愛情を言葉で伝えることが苦手' },
+];
+
+const ZONE_NAMES = { love: '💑 恋愛ゾーン', work: '💼 職場ゾーン', family: '👨‍👩‍👧 家族ゾーン' };
+const RATING_LABELS = ['全く', 'あまり', 'どちらでも', 'やや', '非常に'];
+
+/* ========== 状態 ========== */
+const state = {
+  status: '交際中',
+  age: 25,
+  childhood: '普通',
+  partner: '不明',
+  troubles: [],
+  answers: {}, // {num: 1-5}
+};
+
+const $ = (s) => document.querySelector(s);
+const $$ = (s) => document.querySelectorAll(s);
+
+/* ========== 質問描画 ========== */
+function renderQuestions() {
+  const c = $('#questionsContainer');
+  let html = '';
+  let prevZone = null;
+  QUESTIONS.forEach(q => {
+    if (q.zone !== prevZone) {
+      const count = QUESTIONS.filter(qq => qq.zone === q.zone).length;
+      html += `<div class="zone-divider"><div class="zone-name">${ZONE_NAMES[q.zone]}</div><div class="zone-count">${count} 問</div></div>`;
+      prevZone = q.zone;
+    }
+    const axisClass = q.axis === 'anxiety' ? 'axis-anxiety' : 'axis-avoidance';
+    const axisLabel = q.axis === 'anxiety' ? '不安' : '回避';
+    html += `
+      <div class="question-card" data-num="${q.num}">
+        <div class="q-header">
+          <span class="q-num ${axisClass}">Q${q.num} · ${axisLabel}</span>
+        </div>
+        <div class="q-text">${q.text}</div>
+        <div class="q-rating">
+          ${[1,2,3,4,5].map(v => `<button class="q-rating-btn" data-q="${q.num}" data-v="${v}">${v}</button>`).join('')}
+        </div>
+        <div class="q-rating-labels">
+          <span>全く</span><span>あまり</span><span>どちらでも</span><span>やや</span><span>非常に</span>
+        </div>
+      </div>
+    `;
+  });
+  c.innerHTML = html;
+  // イベント
+  c.querySelectorAll('.q-rating-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const num = parseInt(btn.dataset.q, 10);
+      const val = parseInt(btn.dataset.v, 10);
+      state.answers[num] = val;
+      // 同じ質問の他のボタンをリセット
+      btn.closest('.q-rating').querySelectorAll('.q-rating-btn').forEach(b => b.classList.remove('selected'));
+      btn.classList.add('selected');
+      btn.closest('.question-card').classList.add('answered');
+      updateProgress();
+    });
+  });
+}
+
+function updateProgress() {
+  const answered = Object.keys(state.answers).length;
+  const pct = (answered / 36) * 100;
+  $('#progressCount').textContent = answered;
+  $('#progressFill').style.width = pct + '%';
+  $('#remainingQ').textContent = 36 - answered;
+  const btn = $('#calcBtn');
+  if (answered === 36) {
+    btn.disabled = false;
+    $('#ctaRequired').style.display = 'none';
+  } else {
+    btn.disabled = true;
+    $('#ctaRequired').style.display = '';
+  }
+}
+
+/* ========== 入力イベント ========== */
+function bindGroup(selector, attr, key) {
+  $$(selector + ' .opt-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      $$(selector + ' .opt-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      state[key] = btn.dataset[attr];
+    });
+  });
+}
+bindGroup('#statusGrid', 'status', 'status');
+bindGroup('#childhoodGrid', 'child', 'childhood');
+bindGroup('#partnerGrid', 'partner', 'partner');
+
+const ageSlider = $('#ageSlider');
+ageSlider.addEventListener('input', () => {
+  state.age = parseInt(ageSlider.value, 10);
+  $('#ageVal').textContent = state.age;
+  const pct = ((state.age - 15) / 45) * 100;
+  ageSlider.style.setProperty('--pct', pct + '%');
+});
+ageSlider.style.setProperty('--pct', ((25 - 15) / 45 * 100) + '%');
+
+$$('#troubleGrid input[type="checkbox"]').forEach(cb => {
+  cb.addEventListener('change', () => {
+    cb.closest('.check-row').classList.toggle('checked', cb.checked);
+    state.troubles = Array.from($$('#troubleGrid input:checked')).map(x => x.dataset.trouble);
+  });
+});
+
+/* ========== 計算ロジック ========== */
+function calculateScores() {
+  const zones = ['love', 'work', 'family'];
+  const result = { anxiety: {}, avoidance: {} };
+
+  zones.forEach(zone => {
+    const anxQs = QUESTIONS.filter(q => q.zone === zone && q.axis === 'anxiety');
+    const avoQs = QUESTIONS.filter(q => q.zone === zone && q.axis === 'avoidance');
+    const anxSum = anxQs.reduce((s, q) => s + (state.answers[q.num] || 0), 0);
+    const avoSum = avoQs.reduce((s, q) => s + (state.answers[q.num] || 0), 0);
+    result.anxiety[zone]   = Math.round((anxSum / (anxQs.length * 5)) * 100);
+    result.avoidance[zone] = Math.round((avoSum / (avoQs.length * 5)) * 100);
+  });
+
+  // 総合スコア
+  let anxTotal = (result.anxiety.love + result.anxiety.work + result.anxiety.family) / 3;
+  let avoTotal = (result.avoidance.love + result.avoidance.work + result.avoidance.family) / 3;
+
+  // 幼少期補正
+  const adj = {
+    '温かく安定':   { anx: -5, avo: -5 },
+    '普通':         { anx: 0,  avo: 0 },
+    '不安定':       { anx: +5, avo: 0 },
+    '放任':         { anx: 0,  avo: +5 },
+    '話したくない': { anx: 0,  avo: 0 },
+  }[state.childhood] || { anx: 0, avo: 0 };
+  anxTotal = Math.max(0, Math.min(100, Math.round(anxTotal + adj.anx)));
+  avoTotal = Math.max(0, Math.min(100, Math.round(avoTotal + adj.avo)));
+
+  result.anxTotal = anxTotal;
+  result.avoTotal = avoTotal;
+  result.type = getType(anxTotal, avoTotal);
+  return result;
+}
+
+function getType(anx, avo) {
+  if (anx < 40 && avo < 40) return 'secure';
+  if (anx >= 60 && avo < 40) return 'anxious';
+  if (anx < 40 && avo >= 60) return 'avoidant';
+  if (anx >= 60 && avo >= 60) return 'fearful';
+  // グレーゾーン: 近いものに寄せる
+  if (anx >= avo) return anx >= 50 ? 'anxious' : 'secure';
+  return avo >= 50 ? 'avoidant' : 'secure';
+}
+
+const TYPE_INFO = {
+  secure:   { name: '安定型',     en: 'SECURE',           color: '#22c55e' },
+  anxious:  { name: '不安型',     en: 'ANXIOUS',          color: '#f472b6' },
+  avoidant: { name: '回避型',     en: 'AVOIDANT',         color: '#818cf8' },
+  fearful:  { name: '恐れ回避型', en: 'FEARFUL AVOIDANT', color: '#ef4444' },
+};
+
+/* ========== 繰り返しパターン ========== */
+const PATTERNS = {
+  anxious: [
+    '返信が遅い時、「もしかして怒ってる？」と確認してしまった',
+    '「好き」と言われるより「離れない」という言葉の方が安心した',
+    '相手が楽しそうな写真を見ると、自分が含まれていないと傷ついた',
+    '「別れたくない」が強すぎて、自分から先に試すようなことをした',
+    '「次の人に行かれる前に」という焦りで判断が狂ったことがある',
+  ],
+  avoidant: [
+    '親密になってきた頃、なぜか「終わりにしたい」気持ちが出てきた',
+    '「好き」と言われた瞬間、逃げたくなった',
+    '相手の感情的な話に「どう反応すればいいかわからない」と固まった',
+    '「なんで言ってくれないの」と言われたが、言い方がわからなかった',
+    '1人でいる時間の方が充電できると感じ、恋愛を重荷に感じたことがある',
+  ],
+  fearful: [
+    '近づきたいのに、傷つくのが怖くて、自分から距離を置いた',
+    '「信じてみよう」と思った直後に、裏切りのことを考え始めた',
+    '愛情表現をされると、「この人は何か裏があるのでは」と思った',
+    '離れたくないのに、「どうせ捨てられる」と思って先に傷つけた',
+    '「一緒にいたい」と「逃げたい」が同時にあって、自分でも混乱した',
+  ],
+  secure: [
+    '不安になっても、「話せばわかる」と思って相手に伝えられた',
+    '相手が怒っていても、時間を置けば話し合えると思えた',
+    '離れる時間があっても、「また会える」という安心感があった',
+    '相手の感情を受け止めながら、自分の気持ちも伝えられた',
+    '1人の時間と2人の時間をバランスよく過ごせていた',
+  ],
+};
+
+/* ========== 組み合わせ診断 ========== */
+const COMBINATIONS = {
+  'anxious_avoidant': {
+    label: 'CRAZER DANCE',
+    happens: 'クレジャー・ダンスが起きやすい組み合わせ。不安型が求めるほど、回避型は引いてしまう。回避型が引くほど、不安型は追いかける。このサイクルが止まりにくい関係性です。',
+    strength: '不安型の深い関与と、回避型の独立性が補い合えれば、両者ともに成長できる関係になる可能性があります。',
+    action: '「連絡頻度・一緒にいる時間の目安」を2人で明示的に決めることが最重要です。暗黙の了解にしないことがポイント。',
+  },
+  'anxious_anxious': {
+    label: 'EMOTIONAL ECHO',
+    happens: '2人ともが不安になりやすく、感情が共鳴して増幅しやすい組み合わせ。どちらかが安定していると支え合えますが、同時に崩れると収拾がつかなくなりやすい。',
+    strength: 'お互いの気持ちを深く理解できる。感情の共感力が高く、深い絆を作りやすい関係。',
+    action: 'どちらかが「今は一時的に安定役」を引き受ける意識が必要です。「今日はあなたの番、明日は私の番」と役割を交代する。',
+  },
+  'avoidant_avoidant': {
+    label: 'COOL DISTANCE',
+    happens: '2人ともが感情を出さず、表面上は穏やかに見えるが、実は深くつながれていない関係になりやすい。「なんとなく薄い」「楽だけど寂しい」が蓄積します。',
+    strength: '干渉せずお互いの自律性を尊重できる。ストレスが少ない日常を作りやすい関係。',
+    action: '意図的に感情を言葉にする練習を2人でする必要があります。週1回「今週感じたこと」を交換する時間を作る。',
+  },
+  'secure_anxious': {
+    label: 'GROWTH RELATION',
+    happens: '安定型が不安型の感情を受け止め続けることに消耗する可能性があります。ただし、安定型の一貫した反応が不安型の「獲得された安定」を育む関係にもなりえます。',
+    strength: '最も成長しやすい組み合わせの一つ。不安型が変化できる環境が整っています。',
+    action: '安定型のケアが「一方通行」にならないよう、不安型が「相手も疲れる」ことを理解する努力が必要です。',
+  },
+  'secure_avoidant': {
+    label: 'PATIENT GROWTH',
+    happens: '回避型が安定型の一貫した反応に少しずつ安心し始める関係。ただし、安定型が「なぜ気持ちを言ってくれないんだ」と焦ると、回避型がさらに引きます。',
+    strength: '回避型が変化するのに最も適した環境。安定型の忍耐が鍵になります。',
+    action: '安定型は「待つ力」が必要。回避型の変化は遅いが確実に進みます。3ヶ月単位で見ること。',
+  },
+  'secure_fearful': {
+    label: 'HEALING JOURNEY',
+    happens: '恐れ回避型が安定型の一貫した反応で少しずつ安心していく可能性がある関係。ただし、恐れ回避型は「近づきたい/逃げたい」の波が大きいので、安定型の理解が必要。',
+    strength: '恐れ回避型が「人を信じる」体験を積める貴重な関係。時間をかければ大きな成長が可能。',
+    action: '安定型は「揺れることを許す」姿勢が大事。恐れ回避型は「逃げたくなった時こそ伝える」練習を。',
+  },
+  'secure_secure': {
+    label: 'BALANCED HARMONY',
+    happens: '最もバランスの取れた関係。お互いに感情を素直に伝え、適度な距離感を保てる組み合わせです。',
+    strength: '安定した関係を長く続けられる組み合わせ。お互いに支え合いながら成長できます。',
+    action: '安定を維持するために、定期的に「お互いの気持ち」を確認する時間を作りましょう。',
+  },
+  'anxious_fearful': {
+    label: 'COMPLEX SPIRAL',
+    happens: '不安型が求める分、恐れ回避型は「近づきたい/逃げたい」の波で応答するため、相手の予測がつきにくく不安が増幅されやすい関係。',
+    strength: 'お互いに「傷つきやすさ」を理解できる可能性がある。深い対話があれば変化しやすい。',
+    action: '感情的になりすぎる前に、距離を置く時間を意識的に作る。カウンセリングの併用も推奨。',
+  },
+  'avoidant_fearful': {
+    label: 'DOUBLE DISTANCE',
+    happens: '両者ともに距離を取る傾向があるが、恐れ回避型は時々強く近づきたくなる波があり、回避型がそれに対応できないことが多い関係。',
+    strength: 'お互いに「無理に近づかない」尊重があれば穏やかに過ごせる。',
+    action: '「近づきたい時/離れたい時」のシグナルを言語化する練習。「今日は近づきたい日」と一言。',
+  },
+  'fearful_fearful': {
+    label: 'MIRROR STORM',
+    happens: '2人ともが「近づきたい/逃げたい」の波を抱えるため、感情の嵐が起きやすい関係。お互いに鏡のように傷つけ合うリスクがあります。',
+    strength: '深い理解者になる可能性。「自分と同じ」と感じられる相手は希少。',
+    action: 'カウンセリング併用を強く推奨。1人ずつでも「愛着の安定化」に取り組むと関係も安定します。',
+  },
+};
+
+function getComboKey(myType, partnerKey) {
+  const map = { '不安': 'anxious', '回避': 'avoidant', '恐れ回避': 'fearful', '安定': 'secure' };
+  const partner = map[partnerKey];
+  if (!partner) return null;
+  // 順序を統一（同じ組み合わせを1キーにする）
+  const order = { secure: 0, anxious: 1, avoidant: 2, fearful: 3 };
+  const [a, b] = order[myType] <= order[partner] ? [myType, partner] : [partner, myType];
+  return `${a}_${b}`;
+}
+
+/* ========== 変化ロードマップ ========== */
+const ROADMAPS = {
+  anxious: [
+    { period: '今週から', action: '返信が来ない時、「10分待ってから考える」ルールを作る', detail: '反射的な不安行動を抑える練習。10分待つだけで、衝動的な確認メッセージが減ります。' },
+    { period: '1ヶ月後', action: '「不安になった」という感情を相手に伝える練習をする', detail: '「怖い」「寂しい」を言葉にするだけでOK。問い詰めや確認に変換しない。' },
+    { period: '3〜6ヶ月後', action: '不安の元は「相手」ではなく「自分の解釈」と気づく', detail: '「見捨てられ不安」関連の心理学書 or カウンセリングで構造を深く理解する。' },
+  ],
+  avoidant: [
+    { period: '今週から', action: '1日1回、相手に「今日こう感じた」を1文だけ送る', detail: '完璧な言葉を探さない。「今日疲れた」「今日嬉しかった」だけでOK。' },
+    { period: '1ヶ月後', action: '感情を言葉にすることへの「恥ずかしさ」をそのまま伝える', detail: '「うまく言えないけど、好きだよ」が最初の一歩。完成形を求めない。' },
+    { period: '3〜6ヶ月後', action: '「感情を出すと捨てられる」という信念の根拠を問い直す', detail: '幼少期の体験とのつながりを紙に書く。可能ならカウンセリングで安全に扱う。' },
+  ],
+  fearful: [
+    { period: '今週から', action: '「近づきたい」と「逃げたい」が同時に来た時、どちらも紙に書く', detail: '葛藤を否定せず、両方の気持ちが「あっていい」と受け止める練習。' },
+    { period: '1ヶ月後', action: '相手に「揺れている」ことを伝えてみる', detail: '「今日は近づきたい/今日は離れたい」を言葉で共有する。相手に予測可能性を渡す。' },
+    { period: '3〜6ヶ月後', action: '専門家（心理士・カウンセラー）への相談を真剣に検討する', detail: '恐れ回避型は1人で変えるのが最も難しいタイプ。専門的サポートが効果大。' },
+  ],
+  secure: [
+    { period: '今週から', action: '今の安定を保つために「自分の感情の変化」をメモする習慣をつける', detail: '安定型でも疲労・ストレスで一時的に揺らぐことがある。早期察知が大切。' },
+    { period: '1ヶ月後', action: 'パートナー・友人の愛着スタイルも理解する', detail: '安定型は「他者の愛着の安全基地」になりやすい。相手の理解が関係を深める。' },
+    { period: '3〜6ヶ月後', action: '次世代（子どもや後輩）にも安定型を伝える方法を学ぶ', detail: '安定型は受け継がれる。一貫した反応が、相手の愛着安定化を助けます。' },
+  ],
+};
+
+/* ========== 詳細解説 ========== */
+const TYPE_DETAILS = {
+  anxious: {
+    why: '幼少期、養育者の反応が一貫していないと（時に優しく、時に無視する）、子どもは「愛情を確認するために行動を激しくする」戦略を学びます。これが大人になっても続くのが不安型の構造です。',
+    strengths: ['感情の感度が高く、共感力が強い', '関係性に深くコミットできる', '相手の変化に敏感で、繊細に対応できる'],
+    challenges: ['「愛されているか」の確認が止まらない', '相手の行動を「拒絶のサイン」と解釈しがち', '強い感情が関係を消耗させることがある'],
+    encourage: '「不安型＝メンヘラ」じゃない。これは「心の防衛プログラム」であり、幼少期に「それが最善だった」から形成されたものです。責めるのではなく、理解することが出発点です。',
+  },
+  avoidant: {
+    why: '幼少期、養育者が感情的に距離を置いていたり、子どもの感情を受け止めなかった場合、子どもは「感情を表に出さない方が安全」という戦略を学びます。これが回避型の構造です。',
+    strengths: ['自立心が強く、1人でも安定している', '感情に振り回されず、冷静に判断できる', '相手に依存せず、自分の時間を大切にできる'],
+    challenges: ['親密になりすぎることへの恐怖がある', '感情を言葉にすることが苦手', '相手から「冷たい」と誤解されやすい'],
+    encourage: '「回避型＝冷たい人」じゃない。むしろ「感情が深すぎて怖いから蓋をしている」可能性があります。少しずつ蓋を開ける練習で、確実に変化できます。',
+  },
+  fearful: {
+    why: '幼少期、養育者が「安全であると同時に脅威」だった場合（例：感情の起伏が激しい・虐待）、子どもは「近づきたいけど怖い」という矛盾した戦略を持ちます。最も複雑な愛着スタイルです。',
+    strengths: ['人の感情の機微を深く理解できる', '自分と同じ「揺れる人」に共感できる', '極端な体験を乗り越えてきた強さがある'],
+    challenges: ['「近づきたい/逃げたい」の波が大きい', '自分でも自分の感情が読めない時がある', '関係性が長続きしにくい傾向'],
+    encourage: '恐れ回避型は最も「変化のために専門家の支援」が効果的なタイプです。1人で変えようとせず、心理士・カウンセラーと一緒に進めることを強くお勧めします。',
+  },
+  secure: {
+    why: '幼少期、養育者が一貫して感情を受け止め、安心できる「安全基地」だった場合、子どもは「人は信頼できる」という基本信念を持ちます。これが安定型の基盤です。',
+    strengths: ['感情的に安定していて、関係を長く続けられる', '自分も相手も尊重できるバランス感覚', '困難な状況でも冷静に対話できる'],
+    challenges: ['不安型・回避型の相手を理解するのに時間がかかる', '「揺れる人」の気持ちが想像しにくいことがある', '安定すぎて変化を促せないことがある'],
+    encourage: '安定型のあなたは、パートナーの「安全基地」になれる存在です。相手の愛着スタイルを理解することで、より深い関係を作れます。',
+  },
+};
+
+/* ========== 2軸マップ描画 ========== */
+function renderMap(anx, avo) {
+  const svg = $('#mapSvg');
+  const size = 380, pad = 50;
+  const inner = size - pad * 2;
+  const cx = pad + inner / 2;
+  const cy = pad + inner / 2;
+  // anx: Y軸（上が高い）, avo: X軸（右が高い）
+  // 座標: X = avo / 100 * inner + pad, Y = (100-anx) / 100 * inner + pad
+  const pointX = (avo / 100) * inner + pad;
+  const pointY = ((100 - anx) / 100) * inner + pad;
+
+  let html = '';
+  // 背景の4象限色分け（薄く）
+  html += `<rect x="${pad}" y="${pad}" width="${inner/2}" height="${inner/2}" fill="rgba(239,68,68,0.04)"/>`;  // 左上: 恐れ回避
+  html += `<rect x="${cx}" y="${pad}" width="${inner/2}" height="${inner/2}" fill="rgba(244,114,182,0.04)"/>`;   // 右上: 不安
+  html += `<rect x="${pad}" y="${cy}" width="${inner/2}" height="${inner/2}" fill="rgba(129,140,248,0.04)"/>`;   // 左下: 回避
+  html += `<rect x="${cx}" y="${cy}" width="${inner/2}" height="${inner/2}" fill="rgba(34,197,94,0.04)"/>`;       // 右下: 安定
+
+  // グリッド
+  for (let i = 0; i <= 4; i++) {
+    const x = pad + (inner * i / 4);
+    const y = pad + (inner * i / 4);
+    html += `<line x1="${x}" y1="${pad}" x2="${x}" y2="${pad+inner}" stroke="#1e1b4b" stroke-width="0.5" opacity="0.6"/>`;
+    html += `<line x1="${pad}" y1="${y}" x2="${pad+inner}" y2="${y}" stroke="#1e1b4b" stroke-width="0.5" opacity="0.6"/>`;
+  }
+  // 軸ライン（中心）
+  html += `<line x1="${cx}" y1="${pad}" x2="${cx}" y2="${pad+inner}" stroke="#6366f1" stroke-width="1" opacity="0.5" stroke-dasharray="2 3"/>`;
+  html += `<line x1="${pad}" y1="${cy}" x2="${pad+inner}" y2="${cy}" stroke="#6366f1" stroke-width="1" opacity="0.5" stroke-dasharray="2 3"/>`;
+
+  // 外枠
+  html += `<rect x="${pad}" y="${pad}" width="${inner}" height="${inner}" fill="none" stroke="#6366f1" stroke-width="1.5" opacity="0.7"/>`;
+
+  // ラベル（4象限）
+  html += `<text x="${pad+15}" y="${pad+22}" fill="#ef4444" font-size="10" font-weight="800" font-family="Orbitron">恐れ回避型</text>`;
+  html += `<text x="${cx+inner/2-78}" y="${pad+22}" fill="#f472b6" font-size="10" font-weight="800" font-family="Orbitron">不安型</text>`;
+  html += `<text x="${pad+15}" y="${pad+inner-12}" fill="#818cf8" font-size="10" font-weight="800" font-family="Orbitron">回避型</text>`;
+  html += `<text x="${cx+inner/2-58}" y="${pad+inner-12}" fill="#22c55e" font-size="10" font-weight="800" font-family="Orbitron">安定型</text>`;
+
+  // 軸名
+  html += `<text x="${cx}" y="${pad-18}" fill="#94a3b8" font-size="10" font-weight="700" text-anchor="middle" font-family="Orbitron">不安軸 ↑</text>`;
+  html += `<text x="${pad+inner+10}" y="${cy+4}" fill="#94a3b8" font-size="10" font-weight="700" font-family="Orbitron">回避 →</text>`;
+  html += `<text x="${pad-25}" y="${cy+4}" fill="#94a3b8" font-size="10" font-weight="700" font-family="Orbitron">← 回避</text>`;
+  html += `<text x="${cx}" y="${pad+inner+24}" fill="#94a3b8" font-size="10" font-weight="700" text-anchor="middle" font-family="Orbitron">↓ 不安軸</text>`;
+
+  // 座標値（4角）
+  html += `<text x="${pad}" y="${pad+inner+38}" fill="#475569" font-size="9" font-family="Orbitron">回避:0</text>`;
+  html += `<text x="${pad+inner-30}" y="${pad+inner+38}" fill="#475569" font-size="9" font-family="Orbitron">回避:100</text>`;
+
+  // ★ ポイント（アニメーション）
+  html += `
+    <g>
+      <circle cx="${pointX}" cy="${pointY}" r="0" fill="#fbbf24" opacity="0.3">
+        <animate attributeName="r" from="0" to="22" dur="1.5s" fill="freeze" begin="0.5s"/>
+        <animate attributeName="opacity" from="0.3" to="0" dur="1.5s" fill="freeze" begin="0.5s"/>
+      </circle>
+      <circle cx="${pointX}" cy="${pointY}" r="0" fill="#fbbf24" stroke="#0a0a0f" stroke-width="2">
+        <animate attributeName="r" from="0" to="9" dur="0.8s" fill="freeze" begin="0.3s"/>
+      </circle>
+      <text x="${pointX}" y="${pointY - 14}" fill="#fbbf24" font-size="10" font-weight="900" text-anchor="middle" font-family="Orbitron" opacity="0">
+        YOU
+        <animate attributeName="opacity" from="0" to="1" dur="0.5s" fill="freeze" begin="1.1s"/>
+      </text>
+    </g>
+  `;
+  svg.innerHTML = html;
+}
+
+/* ========== 結果描画 ========== */
+function renderResults() {
+  const r = calculateScores();
+
+  // ① 2軸マップ
+  renderMap(r.anxTotal, r.avoTotal);
+  $('#coordAnx').textContent = r.anxTotal;
+  $('#coordAvo').textContent = r.avoTotal;
+
+  // ② メインタイプ
+  const t = TYPE_INFO[r.type];
+  $('#typeName').textContent = t.name;
+  $('#typeNameEn').textContent = '▸ ' + t.en;
+  animateNum($('#typeAnxScore'), r.anxTotal);
+  animateNum($('#typeAvoScore'), r.avoTotal);
+
+  // ③ 3ゾーン比較
+  renderZoneComparison(r);
+
+  // ④ 繰り返しパターン
+  const patterns = PATTERNS[r.type];
+  $('#patternList').innerHTML = patterns.map(p => `<li>${p}</li>`).join('');
+
+  // ⑤ 組み合わせ診断
+  renderCombo(r.type);
+
+  // ⑥ ロードマップ
+  renderRoadmap(r.type);
+
+  // ⑦ 詳細解説
+  renderDetail(r.type);
+}
+
+function renderZoneComparison(r) {
+  const body = $('#zoneCompBody');
+  const zones = [
+    { id: 'love',   name: '💑 恋愛' },
+    { id: 'work',   name: '💼 職場' },
+    { id: 'family', name: '👨‍👩‍👧 家族' },
+  ];
+  body.innerHTML = zones.map(z => `
+    <div class="zc-row">
+      <div class="zc-zone">${z.name}</div>
+      <div class="zc-bars">
+        <div class="zc-bar-wrap">
+          <span class="axis-label anx">不安</span>
+          <div class="zc-bar"><div class="zc-fill anx" data-pct="${r.anxiety[z.id]}"></div></div>
+          <span class="axis-val">${r.anxiety[z.id]}</span>
+        </div>
+        <div class="zc-bar-wrap">
+          <span class="axis-label avo">回避</span>
+          <div class="zc-bar"><div class="zc-fill avo" data-pct="${r.avoidance[z.id]}"></div></div>
+          <span class="axis-val">${r.avoidance[z.id]}</span>
+        </div>
+      </div>
+    </div>
+  `).join('');
+
+  // バーアニメーション
+  setTimeout(() => {
+    body.querySelectorAll('.zc-fill').forEach(el => {
+      el.style.width = el.dataset.pct + '%';
+    });
+  }, 200);
+
+  // サマリー
+  const maxAnxZone = ['love','work','family'].reduce((a,b) => r.anxiety[a] > r.anxiety[b] ? a : b);
+  const maxAvoZone = ['love','work','family'].reduce((a,b) => r.avoidance[a] > r.avoidance[b] ? a : b);
+  const zoneNamesShort = { love: '恋愛', work: '職場', family: '家族' };
+  $('#zoneSummary').innerHTML = `
+    📊 不安が最も出やすいゾーン：<strong>${zoneNamesShort[maxAnxZone]}</strong>（${r.anxiety[maxAnxZone]}点）<br>
+    📊 回避が最も出やすいゾーン：<strong>${zoneNamesShort[maxAvoZone]}</strong>（${r.avoidance[maxAvoZone]}点）<br>
+    → ゾーンによって愛着スタイルの「出方」が異なります。最もスコアが高いゾーンが、変化への取り組み優先度が高い場所です。
+  `;
+}
+
+function renderCombo(myType) {
+  const block = $('#comboBlock');
+  if (state.partner === '不明' || state.partner === 'なし') {
+    block.style.display = 'none';
+    return;
+  }
+  block.style.display = 'block';
+  const key = getComboKey(myType, state.partner);
+  const combo = COMBINATIONS[key];
+  if (!combo) {
+    block.style.display = 'none';
+    return;
+  }
+  const partnerTypeName = { '不安': '不安型', '回避': '回避型', '恐れ回避': '恐れ回避型', '安定': '安定型' }[state.partner];
+  $('#comboYou').textContent = 'あなた（' + TYPE_INFO[myType].name + '）';
+  $('#comboPartner').textContent = 'パートナー（' + partnerTypeName + '）';
+  $('#comboLabel').textContent = combo.label;
+  $('#comboHappens').textContent = combo.happens;
+  $('#comboStrength').textContent = combo.strength;
+  $('#comboAction').textContent = combo.action;
+}
+
+function renderRoadmap(type) {
+  const steps = ROADMAPS[type] || ROADMAPS.secure;
+  const body = $('#roadmapBody');
+  body.innerHTML = steps.map((s, i) => `
+    <div class="roadmap-step">
+      <div class="roadmap-step-header">
+        <span class="roadmap-step-num">STEP ${i+1}</span>
+        <span class="roadmap-step-period">▸ ${s.period}</span>
+      </div>
+      <div class="roadmap-step-action">${s.action}</div>
+      <div class="roadmap-step-detail">${s.detail}</div>
+    </div>
+  `).join('');
+}
+
+function renderDetail(type) {
+  const d = TYPE_DETAILS[type];
+  const t = TYPE_INFO[type];
+  $('#detailCard').innerHTML = `
+    <h3>📖 ${t.name}の心の仕組み</h3>
+    <div class="detail-block">
+      <div class="detail-block-title">なぜ${t.name}になるのか</div>
+      <div class="detail-block-body">${d.why}</div>
+    </div>
+    <div class="detail-block">
+      <div class="detail-block-title">${t.name}の強み</div>
+      <div class="detail-block-body">
+        <ul>${d.strengths.map(s => `<li>${s}</li>`).join('')}</ul>
+      </div>
+    </div>
+    <div class="detail-block">
+      <div class="detail-block-title">${t.name}の課題</div>
+      <div class="detail-block-body">
+        <ul>${d.challenges.map(s => `<li>${s}</li>`).join('')}</ul>
+      </div>
+    </div>
+    <div class="detail-block encourage">
+      <div class="detail-block-title">💝 大事なこと</div>
+      <div class="detail-block-body">${d.encourage}</div>
+    </div>
+  `;
+}
+
+function animateNum(el, target) {
+  const start = parseInt(el.textContent, 10) || 0;
+  const duration = 1200;
+  const startTime = performance.now();
+  function step(now) {
+    const t = Math.min(1, (now - startTime) / duration);
+    const eased = 1 - Math.pow(1 - t, 3);
+    el.textContent = Math.round(start + (target - start) * eased);
+    if (t < 1) requestAnimationFrame(step);
+    else el.textContent = target;
+  }
+  requestAnimationFrame(step);
+}
+
+/* ========== 計算ボタン ========== */
+$('#calcBtn').addEventListener('click', () => {
+  const resultArea = $('#resultArea');
+  const isFirst = !resultArea.classList.contains('show');
+  resultArea.classList.add('show');
+  $('#ctaWrap').classList.add('calculated');
+  $('#calcBtn').textContent = '↻ 再診断する';
+  renderResults();
+  if (isFirst) {
+    setTimeout(() => {
+      $('#mapSvg').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 200);
+  }
+});
+
+/* ========== シェア ========== */
+function buildShareText() {
+  const r = calculateScores();
+  const t = TYPE_INFO[r.type];
+  return `【愛着スタイル 完全診断】
+
+タイプ：${t.name} (${t.en})
+
+不安スコア：${r.anxTotal}/100
+回避スコア：${r.avoTotal}/100
+
+恋愛：不安${r.anxiety.love}/回避${r.avoidance.love}
+職場：不安${r.anxiety.work}/回避${r.avoidance.work}
+家族：不安${r.anxiety.family}/回避${r.avoidance.family}
+
+#愛着スタイル #完全診断`;
+}
+
+$('#copyBtn').addEventListener('click', async () => {
+  const text = buildShareText();
+  try {
+    await navigator.clipboard.writeText(text);
+    showToast('COPIED');
+  } catch (e) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+    showToast('COPIED');
+  }
+});
+
+$('#tweetBtn').addEventListener('click', () => {
+  const text = encodeURIComponent(buildShareText());
+  const url = encodeURIComponent(location.href);
+  window.open(`https://twitter.com/intent/tweet?text=${text}&url=${url}`, '_blank', 'noopener');
+});
+
+function showToast(msg) {
+  const t = $('#toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 1800);
+}
+
+/* ========== 初期化 ========== */
+renderQuestions();
+updateProgress();
+
+/* 起動オーバーレイをDOMから削除 */
+setTimeout(() => {
+  const ov = document.getElementById('bootOverlay');
+  if (ov) ov.remove();
+}, 2700);
+</script>
+</body>
+</html>
